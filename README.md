@@ -1,45 +1,45 @@
 # Bellows 📸
 
-En desarrollo...
+In development...
 
 
-Bellows (Fuelle) es una aplicación de cámara premium y minimalista para iOS que conecta el hardware moderno de los smartphones con las interacciones analógicas mecánicas y nostálgicas del pasado.
+Bellows is a premium, minimalist camera app for iOS that connects modern smartphone hardware with the mechanical, nostalgic analog interactions of the past.
 
-Inspirada en las clásicas cámaras plegables de mediados de siglo (cámaras de fuelle), toda la interfaz está diseñada en torno a la satisfacción táctil, la elasticidad física y la precisión mecánica.
-
----
-
-## ── La Experiencia Principal ──
-
-### Despliegue del Fuelle desde el Notch
-En lugar de tocar botones tradicionales, Bellows se inicia con una pantalla limpia e inmersiva. Para activar el visor:
-1. **Arrastra hacia abajo** desde el área segura superior (simulando el desplegado físico del fuelle de cuero).
-2. A medida que arrastras, una **animación de resorte fluida y elástica** expande dinámicamente el acordeón del fuelle, revelando un microvisor para capturas rápidas de tipo apuntar y disparar.
-3. Arrastrar más allá del umbral mecánico despliega por completo la consola principal de la cámara con una transición orgánica.
+Inspired by classic mid-century folding cameras (bellows cameras), the entire interface is designed around tactile satisfaction, physical elasticity, and mechanical precision.
 
 ---
 
-## Lenguaje de Diseño y Estética
+## ── The Core Experience ──
 
-Diseñado con un estilo retro premium que valora el espacio en blanco, la tipografía limpia y los colores orgánicos.
-
-*   **Paleta Cream (Retro Cálido):**
-    *   `Fondo Cream`: `#FDFBF7` / `#F7F4EB` — tono cálido nostálgico con textura de papel antiguo.
-    *   `Tipografía Charcoal`: `#2B2B2A` — sepia oscuro de alto contraste.
-    *   `Marrón Cuero Vintage y Oro Mate`: Colores de acento elegantes y táctiles para resaltar las acciones mecánicas clave.
-*   **Respuesta Táctica (Haptics):** Preparado con ganchos de integración para la respuesta háptica nativa (Taptic Engine) de iOS y efectos de sonido de obturador mecánico de alta fidelidad.
+### Unfolding the Bellows from the Notch
+Instead of tapping traditional buttons, Bellows launches with a clean, immersive screen. To activate the viewfinder:
+1. **Drag down** from the safe area at the top (simulating the physical unfolding of the leather bellows).
+2. As you drag, a **fluid, elastic spring animation** dynamically expands the bellows accordion, revealing a micro-viewfinder for quick point-and-shoot captures.
+3. Dragging past the mechanical threshold fully expands the main camera console with an organic transition.
 
 ---
 
-## Pila Tecnológica y Arquitectura
+## Design Language and Aesthetics
+
+Designed with a premium retro style that values white space, clean typography, and organic colors.
+
+*   **Cream Palette (Warm Retro):**
+    *   `Cream Background`: `#FDFBF7` / `#F7F4EB` — nostalgic warm tone with an old-paper texture.
+    *   `Charcoal Typography`: `#2B2B2A` — high-contrast dark sepia.
+    *   `Vintage Leather Brown and Matte Gold`: elegant, tactile accent colors to highlight key mechanical actions.
+*   **Haptic Feedback:** Built with integration hooks for iOS's native haptic feedback (Taptic Engine) and high-fidelity mechanical shutter sound effects.
+
+---
+
+## Tech Stack and Architecture
 
 *   **Framework:** 100% SwiftUI
-*   **Animaciones:** Mecánica personalizada de resorte vector-elástico y física de resorte interactiva nativa de SwiftUI.
-*   **Arquitectura:** Clean Architecture + MVVM, desacoplando los mecanismos de captura de hardware de los módulos de interacción de la interfaz de usuario.
-*   **Requisitos:** iOS 17.0+ y dispositivos iPhone equipados obligatoriamente con Notch o Dynamic Island (muesca flotante de Face ID).
+*   **Animations:** Custom elastic-vector spring mechanics and SwiftUI's native interactive spring physics.
+*   **Architecture:** Clean Architecture + MVVM, decoupling hardware capture mechanisms from UI interaction modules.
+*   **Requirements:** iOS 17.0+ and iPhone devices required to have a Notch or Dynamic Island (floating Face ID cutout).
 
 
 ---
 
-*Desarrollado por Juan M. C.*  
-*Proyecto Showcase de Portafolio*
+*Developed by Juan M. C.*
+*Portfolio Showcase Project*
